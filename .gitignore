@@ -1,0 +1,23 @@
+# Logs e temporários
+*.log
+*.bak
+*.swp
+*~
+
+# Cache do sistema
+.cache/
+.waybar-cache/
+.rofi-history
+.rofi-*
+
+# Arquivos de lock
+*.lock
+
+# Arquivos gerados por sessão
+*.pid
+*.tmp
+
+# Thumbs e imagens temporárias
+*.png~
+*.jpg~
+
